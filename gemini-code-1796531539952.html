@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>耳鍛千本ノック（20題セット練習）</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --primary: #1a73e8;
+      --primary-hover: #1557b0;
+      --playing-bg: #e6f4ea;
+      --playing-border: #34a853;
+      --playing-text: #137333;
+      --border: #dfe3e8;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent-bg: #eef6ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans CJK JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 16px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .topbar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .topbar-left {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      min-width: 0;
+      flex: 1;
+    }
+    #clearChecksBtn {
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-size: 14px;
+      padding: 8px 12px;
+    }
+    select, button {
+      font-size: 15px;
+      border-radius: 8px;
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+    }
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    button.primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      font-weight: 600;
+    }
+    button.primary:hover:not(:disabled) { background: var(--primary-hover); }
+    .status-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      padding: 0 4px;
+    }
+    .audio-path-note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .question-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .q-row {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 56px;
+    }
+    .q-main {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      min-width: 0;
+    }
+    .q-no {
+      font-weight: 700;
+      font-size: 15px;
+      min-width: 66px;
+      color: var(--primary);
+    }
+    .audio-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--primary);
+      background: #edf4ff;
+      border: 1px solid #c6dafc;
+      border-radius: 8px;
+      padding: 8px 14px;
+      cursor: pointer;
+      transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .audio-btn:hover {
+      background: #dceaff;
+    }
+    .audio-btn.playing {
+      background: var(--playing-bg);
+      border-color: var(--playing-border);
+      color: var(--playing-text);
+    }
+    .check-label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      user-select: none;
+      padding: 6px 8px;
+    }
+    .check-label input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      cursor: pointer;
+    }
+    .answer-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .answer-header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .answer-items {
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .answer-items.visible { display: flex; }
+    .ans-row {
+      background: var(--accent-bg);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .ans-en {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .ans-ja {
+      font-size: 14px;
+      color: #374151;
+    }
+    .footer-nav {
+      margin-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+<script>
+// ==========================================
+// 【利用制限の設定（日本時間 JST）】
+// ==========================================
+const ACCESS_LIMIT_CONFIG = {
+  expiryDate: "2027-02-27",
+  startHour: 6,
+  endHour: 24
+};
+// ==========================================
+
+(function setupJstAccessLimit() {
+  const nowUtc = Date.now();
+  const jstDate = new Date(nowUtc + 9 * 60 * 60 * 1000);
+
+  const year = jstDate.getUTCFullYear();
+  const month = String(jstDate.getUTCMonth() + 1).padStart(2, "0");
+  const day = String(jstDate.getUTCDate()).padStart(2, "0");
+  const todayStr = `${year}-${month}-${day}`;
+  const currentHour = jstDate.getUTCHours();
+
+  const endLabel =
+    ACCESS_LIMIT_CONFIG.endHour === 24
+      ? "午後12時（24:00）"
+      : `${ACCESS_LIMIT_CONFIG.endHour}時`;
+
+  const infoHtml = `利用期限：${ACCESS_LIMIT_CONFIG.expiryDate} まで<br>利用時間（JST）：${ACCESS_LIMIT_CONFIG.startHour}時～${endLabel}`;
+
+  let blockTitle = "";
+  let blockMessage = "";
+
+  if (todayStr > ACCESS_LIMIT_CONFIG.expiryDate) {
+    blockTitle = "利用期限が終了しました";
+    blockMessage = `この教材の利用期限（${ACCESS_LIMIT_CONFIG.expiryDate} まで）を過ぎているため、現在は利用できません。`;
+  } else if (
+    currentHour < ACCESS_LIMIT_CONFIG.startHour ||
+    currentHour >= ACCESS_LIMIT_CONFIG.endHour
+  ) {
+    blockTitle = "現在は利用時間外です";
+    blockMessage = `利用可能時間は 午前${ACCESS_LIMIT_CONFIG.startHour}時 ～ ${endLabel} まで（日本時間）です。\n時間になってから再度アクセスしてください。`;
+  }
+
+  function renderBadge() {
+    if (!document.body || document.getElementById("jst-access-limit-badge")) return;
+
+    const badge = document.createElement("span");
+    badge.id = "jst-access-limit-badge";
+    badge.innerHTML = infoHtml;
+    badge.style.cssText = [
+      "margin-left: 4px",
+      "font-size: 11px",
+      "color: #5f6368",
+      "line-height: 1.3",
+      "display: inline-block",
+      "vertical-align: middle",
+      "white-space: nowrap"
+    ].join(";");
+
+    const selectEl = document.querySelector("select");
+    if (selectEl && selectEl.parentElement) {
+      selectEl.parentElement.appendChild(badge);
+    }
+  }
+
+  function renderAfterLoad() {
+    if (!document.body) return;
+
+    if (blockTitle) {
+      document.body.innerHTML = `
+        <div style="
+          min-height: 100vh;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: #f5f7fa;
+          font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+          padding: 20px;
+          box-sizing: border-box;
+        ">
+          <div style="
+            max-width: 440px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 28px 24px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+            text-align: center;
+          ">
+            <h2 style="margin: 0 0 12px; font-size: 20px; color: #d93025;">${blockTitle}</h2>
+            <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #333333; white-space: pre-line;">${blockMessage}</p>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    renderBadge();
+
+    const observer = new MutationObserver(function () {
+      renderBadge();
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+  }
+
+  if (document.readyState === "loading") {
+    window.addEventListener("DOMContentLoaded", renderAfterLoad);
+  } else {
+    renderAfterLoad();
+  }
+})();
+</script>
+  <div class="container">
+    <div class="topbar">
+      <div class="topbar-left">
+        <label for="setSelect"><strong>セット選択:</strong></label>
+        <select id="setSelect"></select>
+      </div>
+      <div>
+        <button id="clearChecksBtn" type="button">この20題のチェックを解除</button>
+      </div>
+    </div>
+
+    <div class="status-bar">
+      <div id="resumeBanner"></div>
+      <div class="audio-path-note">音声配置先: <code id="audioPathDisplay">audio/001.mp3 〜 300.mp3</code></div>
+    </div>
+
+    <div id="questionList" class="question-list"></div>
+
+    <div class="answer-box">
+      <div class="answer-header">
+        <strong>20題終了後の解答（英文・和訳）</strong>
+        <button id="toggleAnsBtn" class="primary" type="button">解答を表示する</button>
+      </div>
+      <div id="answerItems" class="answer-items"></div>
+    </div>
+
+    <div class="footer-nav">
+      <button id="prevSetBtn" type="button">← 前の20題</button>
+      <button id="nextSetBtn" class="primary" type="button">次の20題へ →</button>
+    </div>
+  </div>
+
+  <script>
+    // 同一階層に audio/001.mp3 〜 300.mp3 を置く場合は "" のまま
+    // dictation26-12-6 の audio ブランチを直接指定する場合は例のように設定してください:
+    // const AUDIO_BASE_URL = "https://raw.githubusercontent.com/<ユーザー名>/dictation26-12-6/audio/";
+    const AUDIO_BASE_URL = "";
+
+    const TOTAL_ITEMS = 300;
+    const SET_SIZE = 20;
+
+    function formatNo(no) {
+      return String(no).padStart(3, "0");
+    }
+
+    function getSetName(no) {
+      const start = Math.floor((no - 1) / SET_SIZE) * SET_SIZE + 1;
+      const end = Math.min(start + SET_SIZE - 1, TOTAL_ITEMS);
+      return `${formatNo(start)}-${formatNo(end)}`;
+    }
+
+    function getAudioSrc(no) {
+      const file = `${formatNo(no)}.mp3`;
+      return AUDIO_BASE_URL ? `${AUDIO_BASE_URL.replace(/\/?$/, "/")}${file}` : `audio/${file}`;
+    }
+
+    // ここに新しい 001〜300 の英文・和訳データを設定してください
+    const NEW_DATA = [
+      // 例: { no: 1, en: "New English sentence 1.", ja: "新しい和訳 1。" },
+    ];
+
+    const dataMap = new Map(NEW_DATA.map(d => [d.no, d]));
+    const ITEMS = Array.from({ length: TOTAL_ITEMS }, (_, idx) => {
+      const no = idx + 1;
+      const d = dataMap.get(no) || {};
+      return {
+        no,
+        set: getSetName(no),
+        en: d.en || `（No.${formatNo(no)} の英文未設定）`,
+        ja: d.ja || `（No.${formatNo(no)} の和訳未設定）`,
+        audio: getAudioSrc(no)
+      };
+    });
+
+    const STORAGE_KEY_SET = "dictation_26_12_6_last_set";
+    const STORAGE_KEY_CHECKS = "dictation_26_12_6_checks";
+
+    const sets = [...new Set(ITEMS.map(x => x.set))];
+    const setSelect = document.getElementById("setSelect");
+    const questionList = document.getElementById("questionList");
+    const answerItems = document.getElementById("answerItems");
+    const toggleAnsBtn = document.getElementById("toggleAnsBtn");
+    const resumeBanner = document.getElementById("resumeBanner");
+    const audioPathDisplay = document.getElementById("audioPathDisplay");
+
+    if (audioPathDisplay) {
+      audioPathDisplay.textContent = `${getAudioSrc(1)} 〜 ${getAudioSrc(TOTAL_ITEMS)}`;
+    }
+
+    let currentAudio = null;
+    let currentPlayingBtn = null;
+
+    function resetPlayingState() {
+      if (currentPlayingBtn) {
+        currentPlayingBtn.classList.remove("playing");
+        const noText = currentPlayingBtn.dataset.padded;
+        currentPlayingBtn.textContent = `▶ 音声 ${noText} を聞く`;
+        currentPlayingBtn = null;
+      }
+    }
+
+    function playAudioInline(btn) {
+      const src = btn.dataset.src;
+      const padded = btn.dataset.padded;
+
+      if (currentAudio && currentPlayingBtn === btn) {
+        currentAudio.currentTime = 0;
+        currentAudio.play().catch(err => {
+          console.error("再生エラー:", err);
+          alert(`音声（${src}）の再生に失敗しました。MP3ファイルの配置場所をご確認ください。`);
+        });
+        return;
+      }
+
+      if (currentAudio) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+      }
+      resetPlayingState();
+
+      const audio = new Audio(src);
+      currentAudio = audio;
+      currentPlayingBtn = btn;
+      btn.classList.add("playing");
+      btn.textContent = `🔊 再生中 (${padded})`;
+
+      audio.addEventListener("ended", () => {
+        if (currentPlayingBtn === btn) {
+          resetPlayingState();
+        }
+      });
+
+      audio.addEventListener("error", () => {
+        if (currentPlayingBtn === btn) {
+          resetPlayingState();
+        }
+        alert(`音声（${src}）が見つからないか、再生できません。${getAudioSrc(1)} 〜 ${getAudioSrc(TOTAL_ITEMS)} の配置をご確認ください。`);
+      });
+
+      audio.play().catch(err => {
+        console.error("再生エラー:", err);
+        resetPlayingState();
+        alert(`音声（${src}）の再生に失敗しました。`);
+      });
+    }
+
+    function loadChecks() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY_CHECKS) || "{}");
+      } catch {
+        return {};
+      }
+    }
+
+    function saveChecks(obj) {
+      localStorage.setItem(STORAGE_KEY_CHECKS, JSON.stringify(obj));
+    }
+
+    function initSelect() {
+      sets.forEach(s => {
+        const opt = document.createElement("option");
+        opt.value = s;
+        opt.textContent = `No. ${s}`;
+        setSelect.appendChild(opt);
+      });
+
+      const savedSet = localStorage.getItem(STORAGE_KEY_SET);
+      if (savedSet && sets.includes(savedSet)) {
+        setSelect.value = savedSet;
+        resumeBanner.textContent = `前回の続き（No. ${savedSet}）から再開しています。`;
+      } else {
+        setSelect.value = sets[0] || "001-020";
+        resumeBanner.textContent = `最初のセット（No. ${setSelect.value}）を表示しています。`;
+      }
+    }
+
+    function renderSet(setName) {
+      if (currentAudio) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+      }
+      resetPlayingState();
+
+      localStorage.setItem(STORAGE_KEY_SET, setName);
+      const checks = loadChecks();
+      const targetItems = ITEMS.filter(x => x.set === setName);
+
+      answerItems.classList.remove("visible");
+      toggleAnsBtn.textContent = "解答を表示する";
+
+      questionList.innerHTML = "";
+      answerItems.innerHTML = "";
+
+      targetItems.forEach(item => {
+        const padded = formatNo(item.no);
+        const isChecked = Boolean(checks[item.no]);
+
+        const qDiv = document.createElement("div");
+        qDiv.className = "q-row";
+        qDiv.innerHTML = `
+          <div class="q-main">
+            <span class="q-no">No.${padded}</span>
+            <button type="button" class="audio-btn" data-src="${item.audio}" data-padded="${padded}">▶ 音声 ${padded} を聞く</button>
+          </div>
+          <label class="check-label">
+            <input type="checkbox" data-no="${item.no}" ${isChecked ? "checked" : ""} />
+            <span>済</span>
+          </label>
+        `;
+        questionList.appendChild(qDiv);
+
+        const aDiv = document.createElement("div");
+        aDiv.className = "ans-row";
+        aDiv.innerHTML = `
+          <div class="ans-en">No.${padded} ${item.en}</div>
+          <div class="ans-ja">${item.ja}</div>
+        `;
+        answerItems.appendChild(aDiv);
+      });
+
+      questionList.querySelectorAll(".audio-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          playAudioInline(btn);
+        });
+      });
+
+      questionList.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+        cb.addEventListener("change", () => {
+          const current = loadChecks();
+          current[cb.dataset.no] = cb.checked;
+          saveChecks(current);
+        });
+      });
+
+      const idx = sets.indexOf(setName);
+      document.getElementById("prevSetBtn").disabled = idx <= 0;
+      document.getElementById("nextSetBtn").disabled = idx >= sets.length - 1;
+    }
+
+    setSelect.addEventListener("change", () => {
+      renderSet(setSelect.value);
+      resumeBanner.textContent = `No. ${setSelect.value} を表示中（次回もここから再開します）。`;
+    });
+
+    toggleAnsBtn.addEventListener("click", () => {
+      const shown = answerItems.classList.toggle("visible");
+      toggleAnsBtn.textContent = shown ? "解答を隠す" : "解答を表示する";
+    });
+
+    document.getElementById("clearChecksBtn").addEventListener("click", () => {
+      const checks = loadChecks();
+      ITEMS.filter(x => x.set === setSelect.value).forEach(item => {
+        delete checks[item.no];
+      });
+      saveChecks(checks);
+      renderSet(setSelect.value);
+    });
+
+    document.getElementById("prevSetBtn").addEventListener("click", () => {
+      const idx = sets.indexOf(setSelect.value);
+      if (idx > 0) {
+        setSelect.value = sets[idx - 1];
+        renderSet(setSelect.value);
+        resumeBanner.textContent = `No. ${setSelect.value} を表示中（次回もここから再開します）。`;
+      }
+    });
+
+    document.getElementById("nextSetBtn").addEventListener("click", () => {
+      const idx = sets.indexOf(setSelect.value);
+      if (idx < sets.length - 1) {
+        setSelect.value = sets[idx + 1];
+        renderSet(setSelect.value);
+        resumeBanner.textContent = `No. ${setSelect.value} を表示中（次回もここから再開します）。`;
+      }
+    });
+
+    initSelect();
+    renderSet(setSelect.value);
+  </script>
+</body>
+</html>
