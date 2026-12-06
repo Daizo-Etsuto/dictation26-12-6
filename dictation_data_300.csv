@@ -1,0 +1,301 @@
+﻿no,level,en,ja,explanation
+1,1,My father bought me a new bicycle for my birthday.,私の父は誕生日に新しい自転車を買ってくれました。,第4文型（SVOO：buy＋人＋物）「人に物を買ってあげる」。第3文型に書き換えると buy a new bicycle for me となる。
+2,1,Will you show us your new picture?,あなたの新しい写真を私たちに見せてくれませんか。,第4文型（SVOO：show＋人＋物）「人に物を見せる」。丁寧な依頼の Will you ...?。
+3,1,It is important to study English every day.,毎日英語を勉強することは大切です。,形式主語構文（It is＋形容詞＋to不定詞）「～することは…だ」。
+4,1,I hope to work around the world in the future.,私は将来、世界中で働きたいと思っています。,hope＋to不定詞「～することを望む」。in the future「将来」。
+5,1,She enjoys listening to music.,彼女は音楽を聴くことを楽しんでいます。,enjoy＋動名詞（～ing）「～することを楽しむ」。enjoy の後ろは不定詞ではなく動名詞をとる。
+6,1,I am good at playing soccer.,私はサッカーをすることが得意です。,be good at＋動名詞「～することが得意だ」。前置詞 at の後ろなので動詞は動名詞にする。
+7,1,He left the room without saying goodbye.,彼はさようならも言わずに部屋を出て行った。,without＋動名詞「～することなしに」。
+8,1,I do not know what to do next.,次に何をすべきか私には分かりません。,疑問詞＋to不定詞（what to do）「何をすべきか」。
+9,1,It is difficult to decide when to leave.,いつ出発するか決めるのは難しい。,形式主語（It ... to不定詞）と 疑問詞＋to不定詞（when to leave「いつ出発すべきか」）の組み合わせ。
+10,1,You must not be late for class.,あなたは授業に遅れてはいけません。,must not＋動詞の原形「～してはいけない」（禁止）。be late for ...「～に遅れる」。
+11,1,Do I have to clean this room right now?,今すぐこの部屋を掃除しなければなりませんか。,have to の疑問文（Do＋S＋have to＋動詞の原形?）「～しなければなりませんか」。
+12,1,It is so quiet here that I can sleep well.,ここはとても静かなので、よく眠れます。,so＋形容詞＋that ...「とても～なので…」。
+13,1,What a tall building that is!,なんて背の高い建物なんだろう。,感嘆文（What＋a＋形容詞＋単数名詞＋S＋V!）。
+14,1,How fast he runs!,彼はなんて速く走るのだろう。,感嘆文（How＋副詞＋S＋V!）。
+15,1,Tokyo is much bigger than Osaka.,東京は大阪よりもずっと大きい。,比較級の強調（much＋比較級）「ずっと～」。big は語尾を重ねて bigger。
+16,1,This book is as interesting as that one.,この本はあの本と同じくらい面白い。,原級比較（as＋原級＋as）「～と同じくらい…」。前の単数名詞 book の言い換えに one を用いる。
+17,1,"Of all the seasons, I like autumn the best.",すべての季節の中で、私は秋が一番好きです。,最上級（like ... the best）「一番好きだ」。3つ以上の比較対象には of all ... を用いる。
+18,1,"Which do you like better, English or math?",英語と数学ではどちらが好きですか。,"2つのものを比べる疑問文（Which do you like better, A or B?）。"
+19,1,This song is loved by people all over the world.,この歌は世界中の人々に愛されています。,受動態の基本形（be動詞＋過去分詞＋by ...）。
+20,1,The window was broken by Ken yesterday.,その窓は昨日、ケンによって割られました。,過去形の受動態（was＋過去分詞）。break の過去分詞は broken。
+21,1,I have already finished eating lunch.,私はもう昼食を食べ終えました。,現在完了形（完了：have＋already＋過去分詞）と finish＋動名詞「～し終える」。
+22,1,She has lived here for three years.,彼女は3年間ずっとここに住んでいます。,現在完了形（継続：have/has＋過去分詞＋for＋期間）。
+23,1,Have you ever climbed Mt. Fuji?,あなたは今までに富士山に登ったことがありますか。,現在完了形（経験：Have you ever＋過去分詞?）「今までに～したことがありますか」。
+24,1,This is the watch which I bought last week.,これは私が先週買った時計です。,目的格の関係代名詞（which / that）の文。先行詞が物（the watch）。
+25,1,The boy who visited me yesterday is my cousin.,昨日私を訪ねてきた少年は私のいとこです。,主格の関係代名詞（who）の文。先行詞が人（The boy）。
+26,1,The cat sleeping in the park is very cute.,公園で眠っている猫はとてもかわいいです。,現在分詞の後置修飾（sleeping in the park が The cat を後ろから修飾）。
+27,1,"Because it was raining, we stayed at home.",雨が降っていたので、私たちは家にいました。,理由を表す接続詞 because「～なので」。stay at home「家にいる」。
+28,1,Do you know when they will arrive?,彼らがいつ到着するか知っていますか。,間接疑問文（疑問詞＋主語＋動詞の語順）。when they will arrive。
+29,1,You have to buy a ticket before you get on the train.,電車に乗る前に切符を買わなければなりません。,時を表す接続詞 before「～する前に」と熟語 get on「～に乗る」。
+30,1,Could you tell me how to use this computer?,このパソコンの使い方を教えていただけませんか。,丁寧な依頼 Could you tell me ...? と 疑問詞＋to不定詞（how to use）「～の使い方」。
+31,1,My brother is interested in Japanese history.,私の兄は日本の歴史に興味があります。,重要熟語 be interested in ...「～に興味がある」。
+32,1,He was so surprised that he couldn't say a word.,彼はあまりにもびっくりしたので，一言もいえなかった。,so＋形容詞＋that＋S＋can't [couldn't] ...「あまりに～なので…できない」。
+33,1,He is not only a doctor but also a musician.,彼は医者であるばかりでなく音楽家でもある。,not only A but also B「AだけでなくBも」。
+34,1,Last Wednesday I was so busy that I couldn't meet him.,先週の水曜日，わたしはたいへん忙しかったので彼に会えませんでした。,so＋形容詞＋that＋S＋couldn't ...「大変～だったので…できなかった」。
+35,1,"If we start now, we will be in time for the train.",もし今出発すればわたしたちはその列車に間に合うでしょう。,条件の副詞節（if節）では未来も現在形（start）。be in time for ...「～に間に合う」。
+36,1,Please call me as soon as you arrive at the station.,駅に着いたらすぐにわたしに電話をください。,as soon as＋S＋V「～するとすぐに」。時を表す副詞節なので未来でも現在形（arrive）。
+37,1,It is ten years since my mother died.,母が亡くなってから１０年になります。,It is＋時間＋since＋S＋過去形「～してから…年になる」。
+38,1,Not only he but also his parents are good at tennis.,彼だけでなく彼の両親もテニスがうまい。,not only A but also B が主語のとき、動詞は B（his parents）に一致して複数扱い（are）。
+39,1,"Though she had a little fever, she went to school.",彼女は少し熱があったが学校へ行った。,接続詞 though「～だけれども（譲歩）」。have a little fever「少し熱がある」。
+40,1,"As far as I know, he is honest.",わたしの知る限りでは彼は正直だ。,as far as I know「私の知る限りでは」。
+41,1,"As soon as he saw me, he ran away.",彼はわたしを見るやいなや逃げ出した。,as soon as＋S＋V「～するやいなや」。run away「逃げ出す」。
+42,1,He speaks German as well as French.,彼はフランス語と同様にドイツ語も話す。,B as well as A「Aと同様にBも」。
+43,1,We didn't go out because of the rain.,わたしたちは雨のために外出しなかった。,because of＋名詞（句）「～のために」（接続詞 because との使い分けに注意）。
+44,1,He speaks both French and German.,彼はフランス語もドイツ語も話す。,both A and B「AもBも両方」。
+45,1,Either you or he has to go.,君か彼のどちらかが行かなければならない。,either A or B「AかBのどちらか」。動詞は B（he）に一致して has to go。
+46,1,It was so hot that I could not sleep.,とても暑かったので眠れなかった。,so＋形容詞＋that＋S＋could not ...「とても～だったので…できなかった」。
+47,1,Read as many books as you can.,できるだけたくさん本を読みなさい。,as＋many＋複数名詞＋as＋S＋can「できるだけ多くの～」。
+48,1,She came late as usual.,彼女はいつものように遅れてきた。,as usual「いつものように」。
+49,1,More than 30 people came to the party.,３０人以上の人々がそのパーティーに来た。,more than＋数詞「～より多くの、～以上の」。
+50,1,She doesn't live there any more.,彼女はもうそこには住んでいない。,not ... any more「もはや～ない」（＝ no more）。
+51,1,I got up earlier than usual.,わたしはいつもより早く起きた。,比較級＋than usual「いつもより～」。
+52,1,Her mother must be an American.,彼女のお母さんはアメリカ人にちがいない。,助動詞 must「～に違いない（強い推量）」。
+53,1,You need not go there if it rains tomorrow.,あした雨ならばそこに行かなくてもいいよ。,助動詞 need not＋動詞の原形「～する必要はない（＝ don't have to）」。
+54,1,I was able to swim across the river.,わたしはその川を泳いで渡ることができた。,was able to＋動詞の原形「（実際に）～することができた」（1回の実現には could ではなく was able to を使う）。
+55,1,You had better go home early.,早く家に帰ったほうがよい。,had better＋動詞の原形「～したほうがよい」。
+56,1,This is the biggest plane I have ever seen.,これはわたしが今までに見た最も大きな飛行機です。,最上級＋(that) S have ever＋過去分詞「Sが今までに～した中で最も…」。
+57,1,She decided to go to Austria to study music.,彼女は音楽を学びにオーストリアへ行く決心をした。,decide to＋動詞の原形「～する決心をする」。to study music は不定詞の副詞的用法（目的）。
+58,1,My dream is to work as a volunteer to help poor people.,わたしの夢は貧しい人々を助けるためにボランティアとして働くことです。,不定詞の名詞的用法（be動詞の補語：is to work ...）＋目的（to help ...）。
+59,1,It is very important for you to read a lot of books.,あなたがたにとって，本をたくさん読むことはとても重要です。,形式主語構文（It is＋形容詞＋for＋人＋to不定詞）「人にとって～することは…だ」。
+60,1,This coffee is too hot for me to drink.,このコーヒーはとても熱くてわたしには飲めません。,too＋形容詞＋for＋人＋to不定詞「～すぎて人にとって…できない」。
+61,1,She is old enough to help her mother.,彼女は母親の手伝いができる年齢です。,形容詞＋enough＋to不定詞「～できるほど十分…だ」。
+62,1,I have enough money to buy this book.,ぼくはこの本が買えるだけのお金をもっている。,enough＋名詞＋to不定詞「～できるだけ十分な…」。
+63,1,A lot of mothers want their sons to study more.,多くの母親が息子にもっと勉強して欲しいと思っています。,want＋O＋to不定詞「Oに～してほしい」。
+64,1,It was too hot to sleep last night.,昨夜は暑すぎて眠れなかった。,too＋形容詞＋to不定詞「～すぎて…できない」。
+65,1,How about going fishing this afternoon?,きょうの午後，釣りに行かないか。,How about＋動名詞?「～してはどうですか（提案）」。go＋-ing。
+66,1,Thank you for inviting me to the dinner.,わたしを夕食に招待してくれてありがとう。,thank＋人＋for＋動名詞「～してくれてありがとう」。
+67,1,What do you call this animal in English?,この動物は英語で何と呼びますか。,call＋A＋B の疑問文（What do you call A in English?）「英語でAを何と呼びますか」。
+68,1,She was born on August 10th.,彼女は８月１０日に生まれた。,be born on＋日付「（月日）に生まれる」。
+69,1,The room was filled with children.,その部屋は子供たちでいっぱいだった。,be filled with ...「～でいっぱいである」。
+70,1,He was pleased with the present.,彼はそのプレゼントに喜んだ。,be pleased with ...「～に喜ぶ」。
+71,1,Have you seen my mother at Kyoto Station before?,あなたは以前，私の母に京都駅で会ったことがありますか。,現在完了形（経験：Have you seen ... before?）「以前に～に会ったことがありますか」。
+72,1,The runner ran as fast as he could.,そのランナーはできるだけ速く走った。,as＋原級＋as＋S＋can/could「できるだけ～」。過去時制に合わせて could を用いる。
+73,1,Let's go on a picnic if it is fine next Sunday.,来週の日曜日，晴れたらピクニックへ行こう。,時・条件を表す副詞節（if節）の中では、未来のことでも現在形（is）を用いる。
+74,1,Osaka is one of the biggest cities in Japan.,大阪は日本で最も大きい都市の１つです。,one of the＋最上級＋複数名詞「最も～な…の1つ」。複数名詞 cities に注意。
+75,1,Do you know when she will come back?,あなたは彼女がいつ帰ってくるか知ってますか。,間接疑問文（疑問詞＋S＋V）。「いつ帰ってくるか」は未来の内容なので will come back とする。
+76,1,Do you know the girl playing over there?,あなたはあそこで遊んでいる女の子を知っていますか。,現在分詞の形容詞的用法（playing over there が the girl を後置修飾）。
+77,1,Takeshi ran faster than any other student in this class.,タケシはこのクラスの他のどの生徒よりも速く走りました。,比較級＋than any other＋単数名詞「他のどの～よりも…」（最上級相当表現）。
+78,1,Hiromi is not only honest but also kind.,宏美は正直なだけでなく親切でもある。,not only A but also B「AだけでなくBも」。
+79,1,Why don't we go swimming in the river?,一緒に川に泳ぎに行きませんか。,Why don't we＋動詞の原形?「一緒に～しませんか」。go＋-ing「～しに行く」。
+80,2,The game is about to start.,試合はまさに始まろうとしている。,be about to＋動詞の原形「まさに～しようとしている」。
+81,2,I used to go camping every Sunday.,日曜日ごとにキャンプへ行ったものだ。,used to＋動詞の原形「（以前はよく）～したものだ（過去の習慣）」。go＋-ing。
+82,2,My father has been dead for five years.,わたしの父が亡くなってから５年になります。,has been dead for＋期間「亡くなってから～年になる」（状態を表す形容詞 dead を使う）。
+83,2,Three years have passed since my grandfather died.,わたしの祖父が亡くなって３年になります。,期間＋have passed since＋S＋過去形「～してから…年になる」。
+84,2,There is nothing interesting to see here.,ここには見るべきおもしろいものは何もありません。,nothing＋形容詞＋to不定詞「～すべき…なものは何もない」（-thing は形容詞を後ろに置く）。
+85,2,The poor family has no house to live in.,その貧しい家族には住む家がありません。,不定詞の形容詞的用法（house to live in）。live in a house の関係なので末尾に in が必要。
+86,2,To live abroad is the best way to learn a foreign language.,外国に住むのが外国語を習う最善の方法だ。,不定詞の名詞的用法が主語（To live abroad ...）。the best way to ... は形容詞的用法。
+87,2,He was kind enough to help us.,彼は親切にもわたしたちを助けてくれた。,be＋形容詞＋enough to不定詞「親切にも～してくれる」。
+88,2,I made up my mind to be a doctor.,わたしは医者になる決心をした。,make up one's mind to＋動詞の原形「～する決心をする」。
+89,2,I would like you to come to the party.,あなたにパーティーに来ていただきたい。,would like＋O＋to不定詞「Oに～していただきたい」。
+90,2,I hear you finished reading the book in two days.,その本を２日で読み終えたそうですね。,finish＋動名詞（finished reading）「～し終える」。I hear (that) ...「～だそうだ」。
+91,2,He went on speaking for two hours.,彼は２時間話し続けた。,go on＋動名詞「～し続ける」。
+92,2,We were caught in a storm.,わたしたちは嵐と遭遇した。,be caught in ...「（嵐・雨などに）遭う」。
+93,2,Look at the boy and his dogs that are running over there.,向こうを走っているあの少年と彼の犬たちを見なさい。,先行詞が「人＋動物（the boy and his dogs）」のとき、関係代名詞は that を用いる。
+94,2,Please tell me who cooks breakfast every morning.,毎朝誰が朝食を作るのか私に教えてください。,間接疑問文（疑問詞＋V...）。who が主語を兼ねるため who cooks の語順になる。
+95,2,What is the flower called in English?,その花は英語で何というのですか。,受動態の疑問文（What is ... called in English?）「～は英語で何と呼ばれますか」。
+96,2,This website will tell you where to buy the shoes.,このウェブサイトを見れば，どこでその靴が買えるかわかりますよ。,無生物主語（This website will tell you ...）。疑問詞＋to不定詞（where to buy ...）「どこで買うべきか」。
+97,2,Would you tell me the way to the post office?,郵便局へ行く道を教えていただけませんか。,Would you tell me ...?「～を教えていただけませんか」。the way to ...「～への道」。
+98,2,The letter from her aunt made her happy.,おばさんからの手紙を読んで彼女はうれしかった。,make＋O＋形容詞（made her happy）「Oを幸せな気分にする」。
+99,2,My mother asked me to look after the dog.,母は私に犬の世話をするように頼んだ。,ask＋O＋to不定詞「Oに～するよう頼む」。look after ...「～の世話をする」。
+100,2,Mary spent all the money that she had.,メアリーは持っていたお金をみんな使ってしまった。,all the money (that) she had（先行詞に all があるため関係代名詞は that を用いる）。
+101,2,Please write to me as soon as possible.,できるだけ早く私に手紙を書いてくださいね。,write to＋人「（人）に手紙を書く」。as soon as possible「できるだけ早く」。
+102,2,He knows which store to choose.,彼はどの店を選ぶのがよいか分かっている。,疑問詞＋名詞＋to不定詞（which store to choose）「どの店を選ぶべきか」。
+103,2,What makes you hurry so much?,なぜそんなに急いでいるのですか。,無生物主語＋make＋O＋動詞の原形「何があなたを～させるのか（＝なぜ～するのか）」。
+104,2,How long does it take to walk home from the station?,駅に着いてから家まで歩いてどれくらいかかりますか。,It takes＋時間＋to不定詞 の疑問文（How long does it take to ...?）。
+105,2,I am looking forward to visiting Hokkaido during the summer vacation.,私は夏休みに北海道を訪れるのを楽しみにしている。,look forward to＋動名詞（～ing）「～するのを楽しみに待つ」。to は前置詞なので動詞の原形は不可。
+106,3,He will come here even if it rains.,たとえ雨が降っても彼はここへ来るだろう。,even if＋S＋V「たとえ～しても」。条件節内なので未来でも現在形（rains）。
+107,3,It will not be long before she gets well.,まもなく彼女はよくなるでしょう。,It will not be long before ...「まもなく～するだろう」。get well「よくなる」。
+108,3,He speaks neither French nor German.,彼はフランス語もドイツ語も話さない。,neither A nor B「AもBもどちらも～ない」。
+109,3,He is not a doctor but a teacher.,彼は医者ではなくて教師だ。,not A but B「AではなくてB」。
+110,3,Not only you but also he is wrong.,君だけでなく彼も間違っている。,not only A but also B「AだけでなくBも」。動詞は B（he）に一致して is。
+111,3,Talk louder so that he can hear you.,彼に聞こえるように大きな声で話しなさい。,so that＋S＋can ...「～できるように（目的）」。
+112,3,Summer is at its best now.,今，夏の真っ盛りだ。,at one's best「最高潮で、真っ盛りで」。
+113,3,I have at least fifty CDs.,わたしは少なくとも５０枚のＣＤをもっている。,at least「少なくとも」。
+114,3,You are no longer a child.,あなたはもう子供ではない。,no longer「もはや～ない」（＝ not ... any longer）。
+115,3,I prefer baseball to football.,わたしはフットボールより野球を好む。,prefer A to B「BよりAを好む」（前置詞 to を用いる点に注意）。
+116,3,Mary does not have so many books as her sister.,メアリーは姉ほど本を持っていない。,not so [as]＋many＋複数名詞＋as ...「…ほど多くの～を持っていない」。
+117,3,I won't be able to go shopping with you tomorrow.,あしたは君といっしょに買い物に行けないでしょう。,won't be able to＋動詞の原形「～できないだろう」（未来の不可能）。
+118,3,I cannot afford to buy a car.,わたしはとても車を買う余裕はない。,cannot afford to＋動詞の原形「～する余裕がない」。
+119,3,We could not help laughing at him.,わたしたちは彼を笑わずにはいられなかった。,cannot help＋動名詞「～せずにはいられない」。laugh at ...「～を笑う」。
+120,3,You have only to go there.,君はそこに行くだけでよい。,have only to＋動詞の原形「～するだけでよい」。
+121,3,There used to be a bookstore there.,昔そこには本屋があった。,There used to be ...「昔（かつて）そこに～があった（過去の状態）」。
+122,3,Would you mind shutting the door?,ドアを閉めていただけませんか。,Would you mind＋動名詞?「～していただけませんか（丁寧な依頼）」。
+123,3,I have been to Kyoto Station to see my uncle off.,わたしはおじを見送りに京都駅へ行ってきたところです。,have been to ...「～へ行ってきたところだ（完了）」。see＋人＋off「人を見送る」。
+124,3,I have never read such an interesting story as this.,わたしはこんなにおもしろい物語を読んだことがありません。,現在完了（経験：never）＋such a＋形容詞＋名詞＋as ...「これほど～な…」。
+125,3,I got up early so that I could be in time for the first train.,わたしは始発列車に間に合うように早く起きた。,so that＋S＋can [could] ...「～できるように（目的）」。be in time for ...「～に間に合う」。
+126,3,The boys grew up to be fine young men.,その少年たちは成長して立派な青年になりました。,不定詞の副詞的用法（結果：grew up to be ...）「成長して～になった」。
+127,3,I have too many things to do to go fishing with you today.,きょうはすることが多くて，きみと魚釣りに行けません。,too＋many＋名詞＋to不定詞「～が多すぎて…できない」。
+128,3,At last we asked our math teacher to tell the answer.,とうとうわたしたちは数学の先生に答えを教えてくださるように頼みました。,ask＋O＋to不定詞「Oに～するよう頼む」。
+129,3,I was about to go out when the phone rang.,わたしが出かけようとしたとき，電話が鳴った。,be about to＋動詞の原形＋when ...「まさに～しようとしたとき…した」。
+130,3,He is likely to succeed.,彼は成功しそうだ。,be likely to＋動詞の原形「～しそうだ」。
+131,3,I am ready to go to school.,わたしは学校へ行く準備ができています。,be ready to＋動詞の原形「～する準備ができている」。
+132,3,I am willing to help you.,わたしは喜んであなたをお手伝いします。,be willing to＋動詞の原形「喜んで～する」。
+133,3,He failed to do his homework.,彼は宿題をしなかった。,fail to＋動詞の原形「～し損なう、～しない」。
+134,3,I happened to find an interesting book.,わたしはたまたまおもしろい本を見つけた。,happen to＋動詞の原形「たまたま～する」。
+135,3,He worked hard in order to help poor people.,彼は貧しい人々を助けるために一生懸命働いた。,in order to＋動詞の原形「～するために（目的を明確に示す）」。
+136,3,We managed to finish this work.,わたしたちはなんとかこの仕事をやり終えた。,manage to＋動詞の原形「なんとか～する」。
+137,3,You seem to be sick.,あなたは具合が悪そうです。,seem to＋動詞の原形「～のように見える（～そうだ）」。
+138,3,I am not used to getting up early.,わたしは早起きに慣れていない。,be used to＋動名詞「～することに慣れている」（この to は前置詞なので動名詞が続く）。
+139,3,I could not help laughing at him.,わたしは彼を笑わずにはいられなかった。,cannot help＋動名詞「～せずにはいられない」。
+140,3,I have difficulty in speaking English.,わたしは英語を話すのに苦労している。,have difficulty (in)＋動名詞「～するのに苦労する」。
+141,3,He insisted on doing it.,彼はそれをやると言ってきかなかった。,insist on＋動名詞「～すると主張する（言ってきかない）」。
+142,3,She never speaks without telling a lie.,彼女はしゃべれば必ずうそをつく。,never ... without＋動名詞「～すれば必ず…する」。
+143,3,It is difficult to keep the baby from crying.,赤ん坊を泣かさずにしておくのは難しい。,keep＋O＋from＋動名詞「Oが～しないようにする」。
+144,3,She succeeded in getting the money.,彼女はお金を得ることに成功した。,succeed in＋動名詞「～することに成功する」。
+145,3,There is no knowing the future.,未来を知ることはできない。,There is no＋動名詞「～することはできない（＝ It is impossible to ...）」。
+146,3,It is worth trying.,ためしてみる価値がある。,be worth＋動名詞「～する価値がある」。
+147,3,His parents were not satisfied with the result of the exam.,彼の両親は試験の結果に満足しませんでした。,be satisfied with ...「～に満足している」。
+148,3,My mother was pleased with the new house.,母はその新しい家が気に入りました。,be pleased with ...「～が気に入る、～に喜ぶ」。
+149,3,Why were you laughed at?,あなたはなぜ笑われたのですか。,群動詞（laugh at）の受動態疑問文（Why were you laughed at?）。
+150,3,Nancy is married to Tony.,ナンシーはトニーと結婚している。,be married to ...「～と結婚している」（前置詞は with ではなく to）。
+151,3,He is satisfied with your work.,彼はあなたの仕事に満足している。,be satisfied with ...「～に満足している」。
+152,3,The present sent from America will reach here tomorrow.,アメリカから送って来るプレゼントはあしたこちらに着くでしょう。,過去分詞の形容詞的用法（sent from America が The present を後置修飾）。reach は他動詞なので前置詞不要。
+153,3,"Father didn't look happy, did he?",父は楽しそうには見えませんでしたね。,付加疑問文。前の文が過去の否定（didn't look）なので、後ろは肯定の did he? で受ける。look＋形容詞「～に見える」。
+154,3,It was careless of you to do such a thing.,そのようなことをするとは，あなたは不注意だった。,It is [was]＋人の性質を表す形容詞＋of＋人＋to不定詞「（人）が～するとは…だ」。
+155,3,He is the only student that could solve the problem.,彼はその問題を解くことができた唯一の生徒だ。,先行詞に the only がつくため、関係代名詞は that を用いるのが原則。
+156,3,The man was seen to come into the library.,その男は図書館に入り込むのを目撃された。,知覚動詞の受動態（be seen to不定詞）「～するのを目撃される」。能動態の原形不定詞が受動態では to不定詞に変わる。
+157,3,She is well known to everyone because of her honesty.,彼女はその正直さで有名である。,be well known to＋人「（人）によく知られている」。because of＋名詞「～のために」。
+158,3,She had a lot of brothers to take care of every day.,彼女には毎日世話をしなければならない弟が大勢いました。,不定詞の形容詞的用法（brothers to take care of）。他動詞句 take care of の目的語が brothers なので of を落とさない。
+159,3,I didn't have any children in those days.,当時私には子供は１人もいませんでした。,in those days「当時、その頃は」。否定文なので any＋単数名詞（または複数名詞）を用いる。
+160,3,The poor baby was taken care of by her.,そのかわいそうな赤ん坊は彼女に世話をされた。,群動詞（take care of）の受動態（was taken care of by ...）。前置詞 of まで1つのまとまりとして扱う。
+161,3,Lucy has received a letter saying that her mother got well.,ルーシーは自分の母親が元気になったという手紙を受け取った。,現在分詞の後置修飾（saying that ... が a letter を修飾）。get well「元気になる」。
+162,3,Don't be afraid of making mistakes in speaking English.,英語を話すときに間違えることを恐れるな。,Don't＋動詞の原形（否定命令文）。be afraid of＋動名詞「～することを恐れる」。make mistakes「間違える」。
+163,3,My father prays in front of the photo of his dead mother twice a day.,父は１日２回，亡くなったお母さんの写真の前でお祈りをします。,in front of ...「～の前に」。twice a day「1日2回」。
+164,3,We asked him how many books he read in a month.,私達は彼に１か月に何冊本を読むか尋ねた。,間接疑問文（how many＋複数名詞＋S＋V）。主節が過去（asked）なので時制の一致で read は過去形。
+165,3,It is said that he was one of the best pianists.,彼は，最高のピアニストのひとりであったと言われている。,It is said that ...「～と言われている」。one of the＋最上級＋複数名詞「最も～な…の1人」。
+166,3,It is important to play fair whether you win or lose.,勝とうが負けようが，公正に競技することが大切です。,形式主語 It ... to不定詞。接続詞 whether A or B「AであろうとBであろうと」。
+167,3,I have neither time nor money to take a trip.,旅行する時間もなければお金もありません。,neither A nor B「AもBもない」。不定詞の形容詞的用法（to take a trip）。
+168,3,Tell me what you had for breakfast this morning.,今朝，君が朝食に何を食べたか教えて。,間接疑問文（what＋S＋V）が tell me の直接目的語になる第4文型（SVOO）。
+169,3,Why don't you tell her not to enter this room?,この部屋に入らないように彼女に言ってみてはどうですか。,Why don't you＋動詞の原形?「～してはどうですか」。tell＋O＋not to不定詞「Oに～しないよう言う」。
+170,3,I hear she has had a cold since last week.,彼女は先週からずっと風邪をひいているらしい。,I hear (that) ...「～らしい、～だと聞いている」。現在完了の継続（has had a cold since last week）。
+171,3,You must be tired after your long walk.,長距離歩いた後なので，君は疲れているに違いない。,助動詞 must「～に違いない」。after＋名詞句（your long walk）。
+172,3,There used to be a tall tree in front of this old house.,この古い家の前に，かつて高い木がありました。,There used to be ...「かつて～があった」。in front of ...「～の前に」。
+173,3,I haven't seen my sister for the last two years.,私はここ２年間，ずっと妹に会っていない。,現在完了形（継続：haven't seen ... for the last two years）「ここ2年間ずっと会っていない」。
+174,3,He will be laughed at by his friends.,彼は友達に笑われますよ。,群動詞（laugh at）の未来受動態（will be laughed at by ...）。
+175,3,I wonder when the next train will get to the station.,次の電車はいつ駅に着くかしら。,I wonder＋間接疑問文（when＋S＋V）「いつ～だろうか」。get to ...「～に着く」。
+176,3,It will not be long before my father comes back.,まもなく父は帰ってくるでしょう。,It will not be long before ...「まもなく～するだろう」。before節内は未来でも現在形（comes）。
+177,3,There used to be a post office near my house.,かつて私の家の近くに郵便局がありました。,There used to be ...「かつて～があった」（過去の存在）。
+178,3,You were kind enough to show me the way to the station.,駅への行き方を教えてくれてありがとうございます。,形容詞＋enough＋to不定詞「～するほど十分…だ」。show＋人＋the way to ...「人に～への道を教える」。
+179,3,John is the only student that has lived abroad.,ジョンは外国に住んだことのある唯一の生徒だ。,先行詞に the only がつくため関係代名詞は that を用いる。現在完了形（経験）。
+180,3,I am not so good at playing the piano as you are.,私はあなたほどピアノが得意ではないです。,not so [as]＋原級＋as ...「…ほど～ない」。be good at＋動名詞「～が得意だ」。
+181,3,This book written by a famous writer sells well.,有名な作家が書いたこの本はよく売れている。,過去分詞の後置修飾（written by a famous writer が This book を修飾）。sells well「よく売れる」（自動詞）。
+182,3,Your smile shows that the advice was good.,あなたの笑顔から，その助言がよかったと分かります。,無生物主語（Your smile shows that ...）「あなたの笑顔から～とわかる」。
+183,3,Ten years have passed since Tom went abroad.,トムが外国に行ってから10年の年月が過ぎた。,期間＋have passed since＋S＋過去形「～してから…年が過ぎた」。
+184,3,I was spoken to by the man who was sitting on the bench.,ベンチに座っている男性に話しかけられた。,群動詞（speak to）の受動態（was spoken to by ...）＋主格の関係代名詞 who＋過去進行形。
+185,3,"Your mother isn't interested in baseball, is she?",あなたのお母さんは野球には興味がないのですね。,付加疑問文（前が否定文 isn't interested なので、後ろは肯定の is she?）。be interested in ...。
+186,3,"Didn't he come to your house yesterday? - No, he didn't.",きのう彼はあなたの家へ来なかったのですか。－はい，来ませんでした。,"否定疑問文の答え方。日本語の「はい、来ませんでした」でも、英語は事実が否定なので No, he didn't. と答える。"
+187,3,I have a friend whose house has a red roof.,私には屋根が赤い家に住んでいる友達がいる。,所有格の関係代名詞 whose（whose＋名詞＝その人の～）。先行詞は a friend。
+188,3,This is the house in which I used to live when I was a child.,これは私が子どものころに住んでいた家です。,前置詞＋関係代名詞（in which＝where）。関係代名詞 that の直前には前置詞を置けない点に注意。
+189,3,"The higher you climb a mountain, the colder the air becomes.",山に高く登れば登るほど、空気はますます冷たくなる。,"The＋比較級＋S＋V, the＋比較級＋S＋V「～すればするほど、ますます…」。"
+190,3,Nothing is more important than health.,健康ほど大切なものはない。,否定語＋比較級＋than ～「～ほど…なものはない」（最上級の意味を表す比較構文）。
+191,3,This river is three times as long as that one.,この川はあの川の3倍の長さがある。,倍数表現（倍数＋as＋原級＋as）。「～の3倍の…だ」。that one＝that river。
+192,3,The sky is getting darker and darker.,空はだんだん暗くなってきた。,比較級＋and＋比較級「だんだん～になる」。
+193,3,Never have I seen such a beautiful sight before.,私はこれまでにこれほど美しい景色を見たことがない。,否定語（Never）の文頭倒置（否定語＋助動詞＋S＋動詞）。疑問文と同じ語順になる。
+194,3,The news made him speechless.,その知らせを聞いて彼は言葉を失った。,無生物主語＋make＋O＋C（形容詞）。「その知らせが彼を無口にさせた」。
+195,3,I heard someone knocking at the door.,誰かがドアをノックしているのが聞こえた。,知覚動詞 hear＋O＋現在分詞「Oが～しているのが聞こえる」。
+196,3,Could you help me carry this box to my room?,この箱を部屋まで運ぶのを手伝っていただけませんか。,help＋O＋(to)＋動詞の原形「Oが～するのを手伝う」。
+197,3,The watch needs repairing right away.,その時計はすぐに修理してもらう必要がある。,need＋動名詞（＝need to be＋過去分詞）「～される必要がある」。want / require も同様。
+198,3,Let me congratulate you on your success.,私はあなたの成功を心からお祝い申し上げます。,congratulate＋人＋on＋事柄「人の～を祝う」。前置詞 on に注意。
+199,4,The question may be more or less difficult.,その質問は多少難しいかもしれない。,more or less「多少、いくぶん」。
+200,4,"Sooner or later, he will realize that.",遅かれ早かれ，彼はそれに気づくだろう。,sooner or later「遅かれ早かれ」。
+201,4,"If you speak English every day, you will be able to speak it well in few years.",毎日英語を話すようにすれば，数年で上手に話せるようになるでしょう。,if節内は現在形（speak）。will be able to ...「～できるようになるだろう」。
+202,4,"You may be hungry, but you had better eat as slowly as possible.",あなたは空腹であるかもしれないが，できるだけゆっくり食べるほうがよい。,may「～かもしれない（譲歩）」。had better＋原形。as＋副詞＋as possible「できるだけ～」。
+203,4,We cannot be too careful of our health.,健康にはいくら注意してもし過ぎることはない。,cannot be too＋形容詞「いくら～してもし過ぎることはない」。be careful of ...「～に気をつける」。
+204,4,You ought to be careful of your health.,君は健康に気をつけるべきだ。,ought to＋動詞の原形「～すべきだ」（＝ should）。
+205,4,I'd rather stay home than go out.,わたしは外出するより家にいたい。,would rather A than B「BするよりむしろAしたい」（原形不定詞を用いる）。
+206,4,She proved to be kind.,彼女は親切だとわかった。,prove to＋動詞の原形「～だとわかる（判明する）」。
+207,4,He is so rich as to buy anything.,彼はとても金持ちなので何でも買える。,so＋形容詞＋as to＋動詞の原形「とても～なので…するほどだ」。
+208,4,Do you understand the meaning of the sentence without using a dictionary?,君は辞書を使わないでその文の意味がわかりますか。,without＋動名詞「～しないで」。
+209,4,"As I am poor at writing a letter, I will thank him on the phone tonight.",ぼくは手紙を書くのが苦手なので，今晩電話で彼にお礼を言うつもりだ。,接続詞 as「～なので（理由）」。be poor at＋動名詞「～が苦手だ」。
+210,4,I never listen to his boring lecture without getting sleepy.,私は彼の退屈な講義を聴くといつも眠くなる。,never ... without＋動名詞「～すると必ず…する」。get sleepy「眠くなる」。
+211,4,He failed in crossing the river.,彼は川を渡るのに失敗した。,fail in＋動名詞「～するのに失敗する」。
+212,4,I feel like taking a walk.,散歩をしたい気がする。,feel like＋動名詞「～したい気がする」。
+213,4,It is no use crying over spilt milk.,こぼれた牛乳を嘆いても無駄だ〔覆水盆に返らず〕。,It is no use＋動名詞「～しても無駄だ」。
+214,4,The heavy snow prevented us from going out.,大雪でわたしたちは外出できなかった。,prevent＋O＋from＋動名詞「Oが～するのを妨げる（Oのせいで～できない）」。
+215,4,I was disappointed at her failure.,わたしは彼女の失敗にがっかりした。,be disappointed at ...「～にがっかりする」。
+216,4,Do you know who that girl dancing on the stage is?,ステージの上で踊っているあの少女が誰なのか，あなたは知っていますか。,間接疑問文（who＋S＋V）＋現在分詞の後置修飾（that girl dancing on the stage が主語）。
+217,4,He got angry when he saw how dirty the room was.,その部屋があまりにも汚いので彼は腹を立てた。,間接疑問文（how＋形容詞＋S＋V：how dirty the room was）。when節（時を表す副詞節）で過去時制。
+218,4,The two girls in our class are friendly to each other.,私たちのクラスのその２人の女子はお互いに仲が良い。,be friendly to ...「～と仲が良い／親切である」。each other「お互いに」。
+219,4,Whether he will come or not is another question.,彼が来るかどうかは別の問題だ。,名詞節を導く接続詞 whether ... or not「～かどうか」が主語になっている。
+220,4,He doesn't like being asked to make a speech.,彼は演説を頼まれるのが好きではない。,like＋動名詞の受動態（being asked）「頼まれるのが好き」。ask＋O＋to不定詞「Oに～するよう頼む」。
+221,4,Most of the athletes look younger than they really are.,スポーツ選手のほとんどは実際の年齢より若く見える。,most of the＋複数名詞「～のほとんど」。比較級＋than＋S＋V「…より～」。
+222,4,Lying with my eyes closed made me feel better.,目を閉じて横になっていたら気分が良くなった。,動名詞句（Lying with ...）が主語。with＋O＋過去分詞（with my eyes closed）「目を閉じて」。make＋O＋原形不定詞。
+223,4,He was afraid of being scolded by his parents.,彼は両親に叱られると思った。,be afraid of＋動名詞の受動態（being scolded by ...）「～に叱られるのを恐れる」。
+224,4,Another few minutes' walk will take us to the station.,もう数分歩けば駅に出るよ。,無生物主語構文（Another few minutes' walk will take us to ...）「もう数分歩けば～へ着く」。
+225,4,I am sorry to have kept you waiting so long.,とっても長らくお待たせして申し訳ない。,完了不定詞（to have＋過去分詞）で主節（am sorry）より前の時を表す。keep＋O＋現在分詞「Oを～させ続ける」。
+226,4,This bag has no pocket to put small documents in.,このバッグは小さい書類を入れるポケットがありません。,不定詞の形容詞的用法（pocket to put ... in）。put ... in the pocket の関係なので末尾に in が必要。
+227,4,The climate here is much warmer than that of New York.,ここの気候はニューヨークよりずっと暖かいです。,比較の文で前の単数名詞（The climate）を受ける代名詞 that（that of New York）。much＋比較級で強調。
+228,4,Can Karen make herself understood in Japanese?,カレンの日本語は通じているのでしょうか。,make oneself understood「自分の言うことを理解してもらう」（過去分詞 understood を用いる）。
+229,4,This doll reminds me of my grandmother who was born in Okinawa.,この人形を見ると沖縄で生まれた祖母のことを思い出します。,remind A of B「AにBを思い出させる」。主格の関係代名詞 who＋be born in ...。
+230,4,I don't think it so hard to change his mind.,彼の考えを変えさせるのはさほど難しくないと思います。,think＋it＋形容詞＋to不定詞（形式目的語 it）。「（否定文で）so＋原級」で「それほど～ない」。
+231,4,We had to have the broken door repaired.,私たちはこわれたドアを修理してもらわなければなりませんでした。,have to＋動詞の原形「～しなければならない」。have＋O＋過去分詞（have the broken door repaired）「Oを修理してもらう」。
+232,4,No one knew what language the book was written in.,その本が何語で書かれているのか，誰にも分かりませんでした。,間接疑問文（what language＋S＋V）。written in＋言語 の形になるため末尾に in が必要。
+233,4,How old do you think that gentleman is?,あの紳士は何歳だと思いますか。,疑問詞が文頭に出る間接疑問文（疑問詞＋do you think＋S＋V?）。think があるときは疑問詞を文頭に置く。
+234,4,Our teacher advised us not to leave the problem unsolved.,私たちの先生は，私たちにその問題を未解決のままにしておかないようにと助言した。,advise＋O＋not to不定詞「Oに～しないよう助言する」。leave＋O＋形容詞（過去分詞）「Oを～のままにしておく」。
+235,4,Every action of Mary's shows that she is very honest.,メアリーの行動全てから，彼女がとても誠実であることがわかる。,二重所有格（every action of Mary's）＋接続詞 that 節。
+236,4,Come and see me at any time you are not busy.,あなたが忙しくないときにいつでも私に会いに来なさい。,Come and see me「私に会いに来なさい」。at any time (when) S＋V「～するときはいつでも」。
+237,4,Some people don't know what it is like to be really happy.,中には，本当に幸せだということがどんなものなのかを知らない人がいる。,間接疑問文（what it is like to不定詞）「～することがどんなものか」。
+238,4,You had better thank him for inviting you to the party.,あなたはパーティーに招待してくれたことを彼に感謝した方がよい。,had better＋動詞の原形「～した方がよい」。thank＋人＋for＋動名詞「～してくれたことを人に感謝する」。
+239,4,How careless he was to leave his bag on the train!,電車の中に鞄を置き忘れてくるとは彼はなんと不注意だったのだろう。,How＋形容詞＋S＋V＋to不定詞! の感嘆文。「～するとはなんと不注意だったのだろう」。
+240,4,Some of the people invited to the party may not come.,そのパーティーに招かれている人の中には来ない人がいるかもね。,過去分詞の後置修飾（the people invited to the party）。助動詞 may not「～ないかもしれない」。
+241,4,This country was said to be one of the poorest ones.,この国は最も貧しい国々の中の一つであると言われていた。,S＋be said to不定詞「Sは～と言われている」。one of the＋最上級＋複数名詞。
+242,4,Who is the old gentleman you were with yesterday?,昨日一緒にいた老紳士はどなたですか。,目的格の関係代名詞の省略（the old gentleman (whom) you were with yesterday）。
+243,4,What we must do now is to tell you everything about ourselves.,今我々がしなければならないことは，我々についてのあらゆることをあなたに話すということです。,関係代名詞 what「～すること」（What we must do now が主語）。is to tell ... は名詞的用法。
+244,4,Why don't you keep the water running for a while?,しばらく水を出しっ放しにしておいたらどう。,Why don't you＋動詞の原形?「～したらどうですか」。keep＋O＋現在分詞「Oを～し続ける」。
+245,4,Do you remember if he asked me to book the flight?,彼が私にそのフライトを予約するように頼んだかどうか覚えていますか。,接続詞 if「～かどうか」（remember の目的語）。ask＋O＋to不定詞「Oに～するよう頼む」。
+246,4,I want you to hand in the report by Friday.,報告書を金曜日までに提出しなさい。,want＋O＋to不定詞「Oに～してほしい」。hand in ...「～を提出する」。by Friday「金曜日までに（期限）」。
+247,4,This bus will allow you to save time.,このバスのおかげで時間が節約できるでしょう。,allow＋O＋to不定詞「Oが～できるようにする（～のおかげで…できる）」。
+248,4,Neither novel I read last week was very good.,先週私が読んだ小説はどちらもあまりよくなかった。,neither＋単数名詞「どちらの～も…ない」（単数扱いなので動詞は was）。目的格の関係代名詞省略。
+249,4,Take a look at the picture taken by Tom.,トムが撮った写真を見なさい。,take a look at ...「～を見る」。過去分詞の後置修飾（taken by Tom）。
+250,4,There must be something wrong with this machine.,この機械に何か問題があるに違いない。,There＋助動詞 must＋be＋something＋形容詞（wrong）「～に何か問題があるに違いない」。
+251,4,I found it difficult to answer a question given by the teacher.,先生が出したある質問に答えるのは難しかった。,形式目的語 it（found it difficult to answer ...）＋過去分詞の後置修飾（given by the teacher）。
+252,4,Tom told us such a funny story that we all laughed.,トムはとてもおもしろい話をしたので，私たちは皆笑った。,such＋a＋形容詞＋単数名詞＋that＋S＋V「とても～なので…」。
+253,4,It is reported that many people were injured in the accident.,報道によると，たくさんの人々が事故で負傷したそうだ。,It is reported that ...「～と報道されている」。be injured in ...「～で負傷する」。
+254,4,"You have already learned how to run the machine, haven't you?",その機械の動かし方はもう習いましたね。,付加疑問文（前が現在完了の肯定文 have learned なので、後ろは haven't you?）。how to＋原形。
+255,4,"If he were honest, he would not tell such a lie.",彼が正直なら、そんなうそはつかないだろう。,仮定法過去。現在の事実に反する仮定で、be動詞は主語に関わらず were を用いるのが標準。
+256,4,"Whatever you do, you must do your best.",何をするにしても、最善を尽くさなければならない。,複合関係代名詞 whatever（＝no matter what）「たとえ何を～しても」。副詞節（譲歩）を導く。
+257,4,"However hard he tried, he could not finish it on time.",どんなに一生懸命努力しても、彼は時間通りにそれを終えられなかった。,複合関係副詞 however＋形容詞/副詞＋S＋V「どれほど～しても」（＝no matter how hard）。
+258,4,All he said was true.,彼が言ったことはすべて真実だった。,"先行詞が all, everything, nothing などの場合、関係代名詞は原則として that を使う。"
+259,4,I do not like the way she speaks.,彼女の話し方が私はあまり好きではない。,関係副詞 how と先行詞 the way は同時に使わない（the way S＋V または how S＋V）。
+260,4,This problem is far more difficult than that one.,この問題はその問題よりずっと難しい。,比較級の強調（much / far / even / still＋比較級）。very は使えない。
+261,4,The population of Japan is about twice as large as that of the UK.,日本の人口はイギリスの人口のおよそ2倍である。,population の大小は large/small で表し、比較対象を合わせるため that of ～ を使う。
+262,4,Not less than five hundred students took part in the meeting.,少なくとも500人の生徒がその集会に参加した。,not less than ～「少なくとも～（＝at least ～）」。no less than ～「～もの（多さの強調）」と区別。
+263,4,It was not until I got home that I realized I had lost my wallet.,私が家に帰って初めて、財布を落としたことに気づいた。,not until ～ の強調構文（It was not until A that B）「Aして初めてBした」。
+264,4,The heavy rain forced us to cancel the excursion.,激しい雨のために私たちは遠足を中止せざるを得なかった。,無生物主語＋force＋O＋to不定詞「～のせいでOは…せざるを得なかった」。
+265,4,"I do not like the movie, and neither does my brother.",私はその映画が好きではないし、弟も同様だ。,否定の同意を表す倒置（neither/nor＋助動詞/be動詞＋S）「～もまたそうではない」。
+266,4,I heard my name called by someone.,私は誰かが私の名前を呼ぶのを聞いた。,知覚動詞 hear＋O＋過去分詞「Oが～されるのを聞く」。name は「呼ばれる」側なので過去分詞。
+267,4,Do not leave the front door unlocked.,玄関のドアに鍵をかけたままにしてはいけません。,leave＋O＋C（形容詞・過去分詞）「Oを～の状態のままにしておく」。unlocked「鍵のかかっていない」。
+268,4,He is looked up to by all his classmates.,彼はクラスメート全員から尊敬されている。,群動詞の受動態（look up to「～を尊敬する」→ be looked up to by ～）。前置詞を落とさない。
+269,4,The news that he passed the exam made all of us happy.,彼が試験に合格したという知らせは私たち全員を喜ばせた。,同格の that（The news that＋完全な文「～という知らせ」）。関係代名詞と区別する。
+270,5,"Sad to say, young people aren't kind to the old before they are told to.",残念なことに，若者たちは言われなければ，年取った人たちに親切にしない。,the＋形容詞（the old）「年取った人々」。before＋S＋V「～する前に」。代不定詞 to（to be kind の省略）。
+271,5,Don't let a child go to such a dangerous spot late at night.,子供を夜遅くそんな危険な場所に行かせてはいけない。,使役動詞 let＋O＋動詞の原形「Oに～させる」。such a＋形容詞＋単数名詞。
+272,5,John was spoken to by a stranger on his way to school.,ジョンは学校に行く途中で知らない人から話しかけられた。,群動詞（speak to）の受動態（was spoken to by ...）。on one's way to ...「～へ行く途中で」。
+273,5,It is important to find out that things can sometimes go wrong.,物事は時にうまくいかないことがあるとわかることは大事だ。,形式主語 It＋is＋形容詞＋to不定詞。find out that ...「～ということがわかる」。go wrong「うまくいかない」。
+274,5,The noise from the house next door kept me awake all night.,隣家の騒音で私は一晩中眠れなかった。,keep＋O＋形容詞（kept me awake）「Oを～の状態にしておく」。next door「隣の」。
+275,5,I regret to tell you that she is greatly disappointed.,残念ながら彼女はとても失望していると言わなければなりません。,regret＋to不定詞「残念ながら～しなければならない」。be disappointed「失望している」。
+276,5,I don't care about what people think of me.,僕は人が自分のことをどう思っているか気にならない。,care about ...「～を気にする」。関係代名詞 what「～すること」。think of ...「～について思う」。
+277,5,How many students do you think there are in this school?,この学校には生徒が何人いると思いますか。,疑問詞が文頭に出る間接疑問文（How many students do you think there are ...?）。
+278,5,Why do you think almost every school has a library?,ほとんどの学校に図書館がありますが，どうしてだと思いますか。,疑問詞が文頭に出る間接疑問文（Why do you think ...?）。almost every＋単数名詞。
+279,5,The reason why he was late for the meeting was that the train stopped because of the snow.,彼が会議に遅れた理由は、電車が雪で止まったからだった。,関係副詞 why（先行詞 the reason）と、補語になる名詞節の that「～ということ」。
+280,5,She is second to none in her class.,彼女はクラスの中で誰にも劣らず優秀な生徒だ。,second to none「誰にも劣らない（＝一番である）」。最上級に相当する重要イディオム。
+281,5,He is more of a poet than a scholar.,彼はどちらかといえば学者というより詩人だ。,more A than B「BというよりむしろA」。
+282,5,It was Tom that I met at the station yesterday.,私が昨日駅で会ったのはトムだった。,強調構文（It is/was＋強調したい語句＋that ...）。人でも that（または who）を使う。
+283,5,What was it that made her so angry?,一体何が彼女をそんなに怒らせたのですか。,疑問詞の強調構文（疑問詞＋is/was it that ...?）。難関私立で語順整序の定番。
+284,5,"Not only can he speak English, but he can also speak French well.",彼は英語が話せるだけでなく、フランス語も上手に話せる。,"Not only が文頭に出たときの倒置（Not only＋助動詞＋S＋V, but ... also ...）。"
+285,5,"Seen from a distance, the island looks like a big whale.",遠くから見ると、その島は大きなクジラのように見える。,受動態の分詞構文（(Being) Seen from ...）。主節の主語 the island との受動関係から過去分詞を使う。
+286,5,"Not knowing what to do, I asked my teacher for help.",何をすべきかわからなかったので、私は先生に助けを求めた。,否定の分詞構文（Not＋現在分詞）。not は分詞の直前に置く。
+287,5,"Generally speaking, Japanese people are said to be very polite.",一般に言って、日本人はとても礼儀正しいと言われている。,独立分詞構文の慣用表現（Generally speaking「一般に言って」）。
+288,5,He was standing there with his arms folded.,彼は腕を組んでそこに立っていた。,付帯状況の with（with＋O＋過去分詞）。腕は「組まれる」ので過去分詞 folded を使う。
+289,5,The girl was walking in the park with her dog following her.,犬が後ろをついてくるので、その少女は公園を歩いていた。,付帯状況の with（with＋O＋現在分詞）。犬が「ついてくる」能動関係なので following。
+290,5,"Weather permitting, we will go hiking tomorrow.",天気さえよければ、私たちは明日ハイキングに行くつもりだ。,独立分詞構文の慣用（Weather permitting「天気が許せば」＝If weather permits）。
+291,5,I had my hair cut at the barber's in front of the station yesterday.,私は昨日、駅前の床屋で髪を切ってもらった。,have＋O（物）＋過去分詞「Oを～してもらう（させる）」。cut の過去分詞は cut。
+292,5,It was difficult to make myself heard in the crowded room.,混雑した部屋の中で自分の声を相手に届かせるのは難しかった。,make oneself heard / understood「自分の声を聞かせる／意思を伝える」（再帰代名詞＋過去分詞）。
+293,5,I make it a rule to get up at six every morning.,私は毎朝6時に起きることにしている。,make it a rule to do「～することにしている」（形式目的語 it）。
+294,5,I owe what I am today to my parents.,私が今日あるのはすべて両親のおかげだ。,owe A to B「AはBのおかげである」。what I am「現在の私」。
+295,5,We could not help but object to the plan.,私たちはその計画に反対せざるを得なかった。,cannot help but＋動詞の原形「～せざるを得ない」（＝cannot help ~ing）。object to「～に反対する」。
+296,5,"Whenever I look at this picture, I am reminded of my childhood.",この写真を見ると、いつも子どものころを思い出す。,remind A of B の受動態（A be reminded of B）「AはBを思い出す」。whenever「～するときはいつでも」。
+297,5,I cannot make out what you are trying to say.,君が言おうとしていることが私にはよくわからない。,make out「～を理解する・見分ける」。what＋S＋V「～すること」。
+298,5,Take an umbrella with you in case it rains.,雨が降るといけないので、傘を持っていきなさい。,in case＋S＋V「～するといけないから／～する場合に備えて」。
+299,5,"As long as you keep your promise, you may go anywhere.",約束を守る限り、君はどこへ行ってもよい。,as long as＋S＋V「～する限り（条件）」。keep one's promise「約束を守る」。
+300,5,He gave up drinking for the sake of health.,彼は健康のために酒をやめた。,for the sake of ～「～のために」
