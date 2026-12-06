@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>耳鍛千本ノック（20題セット練習）</title>
+  <title>耳鍛300本ノック（20題セット練習）</title>
   <style>
     :root {
       --bg: #f6f8fb;
@@ -85,10 +85,6 @@
       color: var(--muted);
       margin-bottom: 12px;
       padding: 0 4px;
-    }
-    .audio-path-note {
-      font-size: 12px;
-      color: var(--muted);
     }
     .question-list {
       display: flex;
@@ -310,6 +306,7 @@ const ACCESS_LIMIT_CONFIG = {
   }
 })();
 </script>
+
   <div class="container">
     <div class="topbar">
       <div class="topbar-left">
@@ -322,8 +319,7 @@ const ACCESS_LIMIT_CONFIG = {
     </div>
 
     <div class="status-bar">
-      <div id="resumeBanner"></div>
-      <div class="audio-path-note">音声配置先: <code id="audioPathDisplay">audio/001.mp3 〜 300.mp3</code></div>
+      <div id="resumeBanner">読み込み中...</div>
     </div>
 
     <div id="questionList" class="question-list"></div>
@@ -343,64 +339,83 @@ const ACCESS_LIMIT_CONFIG = {
   </div>
 
   <script>
-    // 同一階層に audio/001.mp3 〜 300.mp3 を置く場合は "" のまま
-    // dictation26-12-6 の audio ブランチを直接指定する場合は例のように設定してください:
-    // const AUDIO_BASE_URL = "https://raw.githubusercontent.com/<ユーザー名>/dictation26-12-6/audio/";
-    const AUDIO_BASE_URL = "";
-
-    const TOTAL_ITEMS = 300;
+    const CSV_PATH = "dictation_data_300.csv";
+    const AUDIO_BASE_URL = "https://raw.githubusercontent.com/Daizo-Etsuto/dictation26-12-6/audio/";
     const SET_SIZE = 20;
-
-    function formatNo(no) {
-      return String(no).padStart(3, "0");
-    }
-
-    function getSetName(no) {
-      const start = Math.floor((no - 1) / SET_SIZE) * SET_SIZE + 1;
-      const end = Math.min(start + SET_SIZE - 1, TOTAL_ITEMS);
-      return `${formatNo(start)}-${formatNo(end)}`;
-    }
-
-    function getAudioSrc(no) {
-      const file = `${formatNo(no)}.mp3`;
-      return AUDIO_BASE_URL ? `${AUDIO_BASE_URL.replace(/\/?$/, "/")}${file}` : `audio/${file}`;
-    }
-
-    // ここに新しい 001〜300 の英文・和訳データを設定してください
-    const NEW_DATA = [
-      // 例: { no: 1, en: "New English sentence 1.", ja: "新しい和訳 1。" },
-    ];
-
-    const dataMap = new Map(NEW_DATA.map(d => [d.no, d]));
-    const ITEMS = Array.from({ length: TOTAL_ITEMS }, (_, idx) => {
-      const no = idx + 1;
-      const d = dataMap.get(no) || {};
-      return {
-        no,
-        set: getSetName(no),
-        en: d.en || `（No.${formatNo(no)} の英文未設定）`,
-        ja: d.ja || `（No.${formatNo(no)} の和訳未設定）`,
-        audio: getAudioSrc(no)
-      };
-    });
 
     const STORAGE_KEY_SET = "dictation_26_12_6_last_set";
     const STORAGE_KEY_CHECKS = "dictation_26_12_6_checks";
 
-    const sets = [...new Set(ITEMS.map(x => x.set))];
+    let ITEMS = [];
+    let sets = [];
+
     const setSelect = document.getElementById("setSelect");
     const questionList = document.getElementById("questionList");
     const answerItems = document.getElementById("answerItems");
     const toggleAnsBtn = document.getElementById("toggleAnsBtn");
     const resumeBanner = document.getElementById("resumeBanner");
-    const audioPathDisplay = document.getElementById("audioPathDisplay");
-
-    if (audioPathDisplay) {
-      audioPathDisplay.textContent = `${getAudioSrc(1)} 〜 ${getAudioSrc(TOTAL_ITEMS)}`;
-    }
 
     let currentAudio = null;
     let currentPlayingBtn = null;
+
+    function formatNo(no) {
+      return String(no).padStart(3, "0");
+    }
+
+    function getSetName(no, total) {
+      const start = Math.floor((no - 1) / SET_SIZE) * SET_SIZE + 1;
+      const end = Math.min(start + SET_SIZE - 1, total);
+      return `${formatNo(start)}-${formatNo(end)}`;
+    }
+
+    function parseCSV(text) {
+      const cleanText = text.replace(/^\uFEFF/, "");
+      const rows = [];
+      let row = [];
+      let field = "";
+      let inQuotes = false;
+
+      for (let i = 0; i < cleanText.length; i++) {
+        const c = cleanText[i];
+        const next = cleanText[i + 1];
+
+        if (inQuotes) {
+          if (c === '"' && next === '"') {
+            field += '"';
+            i++;
+          } else if (c === '"') {
+            inQuotes = false;
+          } else {
+            field += c;
+          }
+        } else {
+          if (c === '"') {
+            inQuotes = true;
+          } else if (c === ",") {
+            row.push(field);
+            field = "";
+          } else if (c === "\r" && next === "\n") {
+            row.push(field);
+            rows.push(row);
+            row = [];
+            field = "";
+            i++;
+          } else if (c === "\n" || c === "\r") {
+            row.push(field);
+            rows.push(row);
+            row = [];
+            field = "";
+          } else {
+            field += c;
+          }
+        }
+      }
+      if (field.length > 0 || row.length > 0) {
+        row.push(field);
+        rows.push(row);
+      }
+      return rows.filter(r => r.some(cell => cell.trim() !== ""));
+    }
 
     function resetPlayingState() {
       if (currentPlayingBtn) {
@@ -418,8 +433,8 @@ const ACCESS_LIMIT_CONFIG = {
       if (currentAudio && currentPlayingBtn === btn) {
         currentAudio.currentTime = 0;
         currentAudio.play().catch(err => {
-          console.error("再生エラー:", err);
-          alert(`音声（${src}）の再生に失敗しました。MP3ファイルの配置場所をご確認ください。`);
+          console.error("再生エラー:", src, err);
+          alert(`音声の再生に失敗しました。\n確認URL: ${src}`);
         });
         return;
       }
@@ -431,6 +446,7 @@ const ACCESS_LIMIT_CONFIG = {
       resetPlayingState();
 
       const audio = new Audio(src);
+      audio.preload = "auto";
       currentAudio = audio;
       currentPlayingBtn = btn;
       btn.classList.add("playing");
@@ -446,13 +462,15 @@ const ACCESS_LIMIT_CONFIG = {
         if (currentPlayingBtn === btn) {
           resetPlayingState();
         }
-        alert(`音声（${src}）が見つからないか、再生できません。${getAudioSrc(1)} 〜 ${getAudioSrc(TOTAL_ITEMS)} の配置をご確認ください。`);
+        alert(`音声が見つからないか、再生できません。\n確認URL: ${src}`);
       });
 
       audio.play().catch(err => {
-        console.error("再生エラー:", err);
-        resetPlayingState();
-        alert(`音声（${src}）の再生に失敗しました。`);
+        console.error("再生開始エラー:", src, err);
+        if (currentPlayingBtn === btn) {
+          resetPlayingState();
+        }
+        alert(`音声の再生に失敗しました。\n確認URL: ${src}`);
       });
     }
 
@@ -469,6 +487,7 @@ const ACCESS_LIMIT_CONFIG = {
     }
 
     function initSelect() {
+      setSelect.innerHTML = "";
       sets.forEach(s => {
         const opt = document.createElement("option");
         opt.value = s;
@@ -524,7 +543,7 @@ const ACCESS_LIMIT_CONFIG = {
         const aDiv = document.createElement("div");
         aDiv.className = "ans-row";
         aDiv.innerHTML = `
-          <div class="ans-en">No.${padded} ${item.en}</div>
+          <div class="ans-en">No.${padded}　${item.en}</div>
           <div class="ans-ja">${item.ja}</div>
         `;
         answerItems.appendChild(aDiv);
@@ -586,8 +605,46 @@ const ACCESS_LIMIT_CONFIG = {
       }
     });
 
-    initSelect();
-    renderSet(setSelect.value);
+    async function initApp() {
+      try {
+        const res = await fetch(`${CSV_PATH}?v=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        const rows = parseCSV(text);
+        if (rows.length < 2) throw new Error("CSVデータが不足しています");
+
+        const headers = rows[0].map(h => h.trim().toLowerCase());
+        const noIdx = headers.indexOf("no");
+        const enIdx = headers.indexOf("en");
+        const jaIdx = headers.indexOf("ja");
+
+        const dataRows = rows.slice(1);
+        const total = dataRows.length;
+
+        ITEMS = dataRows.map((r, idx) => {
+          const no = noIdx >= 0 && r[noIdx] ? Number(r[noIdx]) : idx + 1;
+          const en = enIdx >= 0 ? (r[enIdx] || "").trim() : "";
+          const ja = jaIdx >= 0 ? (r[jaIdx] || "").trim() : "";
+          const padded = formatNo(no);
+          return {
+            no,
+            set: getSetName(no, total),
+            en,
+            ja,
+            audio: `${AUDIO_BASE_URL}${padded}.mp3`
+          };
+        });
+
+        sets = [...new Set(ITEMS.map(x => x.set))];
+        initSelect();
+        renderSet(setSelect.value);
+      } catch (err) {
+        console.error("CSV読み込みエラー:", err);
+        resumeBanner.textContent = `データファイル（${CSV_PATH}）の読み込みに失敗しました。index.html と同じフォルダに配置してください。`;
+      }
+    }
+
+    initApp();
   </script>
 </body>
 </html>
